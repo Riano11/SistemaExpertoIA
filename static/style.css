@@ -1,0 +1,158 @@
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f6f9;
+    margin:40px;
+}
+
+.contenedor{
+    width:800px;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0px 0px 10px rgba(0,0,0,0.2);
+}
+
+h1{
+    text-align:center;
+    color:#003366;
+}
+
+input{
+    width:100%;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    background:#007bff;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#0056b3;
+}
+
+.resultado{
+    margin-top:30px;
+    padding:20px;
+    background:#eef5ff;
+    border-left:5px solid #007bff;
+    border-radius:5px;
+}
+
+.tarjetas{
+    display:flex;
+    gap:15px;
+    margin-bottom:20px;
+}
+
+.tarjeta{
+    flex:1;
+    background:white;
+    padding:15px;
+    border-radius:8px;
+    text-align:center;
+    box-shadow:0 0 5px rgba(0,0,0,0.15);
+}
+
+.tarjeta h4{
+    margin:0;
+    color:#003366;
+}
+
+.tarjeta p{
+    font-size:18px;
+    font-weight:bold;
+}
+
+/* PERFIL */
+
+.perfil-conservador{
+    background:#d4edda;
+    border-left:5px solid #28a745;
+}
+
+.perfil-moderado{
+    background:#fff3cd;
+    border-left:5px solid #ffc107;
+}
+
+.perfil-agresivo{
+    background:#f8d7da;
+    border-left:5px solid #dc3545;
+}
+
+
+/* PRIORIDAD */
+
+.prioridad-baja{
+    background:#d4edda;
+    border-left:5px solid #28a745;
+}
+
+.prioridad-media{
+    background:#fff3cd;
+    border-left:5px solid #ffc107;
+}
+
+.prioridad-alta{
+    background:#ffe5b4;
+    border-left:5px solid #fd7e14;
+}
+
+.prioridad-critica{
+    background:#f8d7da;
+    border-left:5px solid #dc3545;
+}
+
+
+/* ESTRATEGIA */
+
+.estrategia{
+    background:#d1ecf1;
+    border-left:5px solid #0d6efd;
+}
+.explicacion-box{
+    background: #f8f9fa;
+    border-left: 5px solid #0d6efd;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+.explicacion-box pre{
+    white-space: pre-wrap;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+}
+
+input[type="range"]{
+    width: 100%;
+    margin-top: 8px;
+}
+
+span{
+    font-weight: bold;
+    color: #0d6efd;
+}
+
+.analisis{
+    margin-top: 25px;
+    background: #f8f9fa;
+    border-left: 5px solid #0d6efd;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.analisis p{
+    text-align: justify;
+    line-height: 1.7;
+    margin: 0;
+}

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Sistema Experto Híbrido para Gestión de Inversiones</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<h1>Sistema Experto Híbrido para Gestión de Inversiones</h1>
+
+<form method="POST">
+
+    <label>
+        ¿Qué tan cómodo te sientes asumiendo riesgos financieros?
+        <br>
+        <small>
+            10 = Evito los riesgos | 100 = Estoy dispuesto a asumir riesgos elevados
+        </small>
+    </label>
+
+    <input type="range" name="riesgo" min="10" max="100" step="10" value="50"
+           oninput="valorRiesgo.innerText=this.value">
+    <span id="valorRiesgo">50</span>
+
+    <br><br>
+
+    <label>
+        ¿Cuál es tu nivel de experiencia en inversiones?
+        <br>
+        <small>
+            10 = Principiante | 100 = Experto
+        </small>
+    </label>
+
+    <input type="range" name="experiencia" min="10" max="100" step="10" value="50"
+           oninput="valorExperiencia.innerText=this.value">
+    <span id="valorExperiencia">50</span>
+
+    <br><br>
+
+    <label>
+        ¿Qué tan dispuesto estás a mantener una inversión durante períodos prolongados?
+        <br>
+        <small>
+            10 = 1 año | 50 = 3 años | 100 = 5 años o más
+        </small>
+    </label>
+
+    <input type="range" name="horizonte" min="10" max="100" step="10" value="50"
+           oninput="valorHorizonte.innerText=this.value">
+    <span id="valorHorizonte">50</span>
+
+    <br><br>
+
+    <label>
+        ¿Qué tan importante es para ti aumentar tu capital?
+        <br>
+        <small>
+            10 = Poco importante | 100 = Muy importante
+        </small>
+    </label>
+
+    <input type="range" name="capital" min="10" max="100" step="10" value="50"
+           oninput="valorCapital.innerText=this.value">
+    <span id="valorCapital">50</span>
+
+    <br><br>
+
+    <label>
+        ¿Qué nivel de riesgo estás dispuesto a asumir?
+        <br>
+        <small>
+            10 = Riesgo mínimo | 100 = Riesgo muy alto
+        </small>
+    </label>
+
+    <input type="range" name="nivel_riesgo" min="10" max="100" step="10" value="50"
+           oninput="valorNivelRiesgo.innerText=this.value">
+    <span id="valorNivelRiesgo">50</span>
+
+    <br><br>
+
+    <label>
+        ¿Qué rentabilidad esperas obtener de tus inversiones?
+        <br>
+        <small>
+            10 = Rentabilidad baja y estable | 100 = Rentabilidad alta
+        </small>
+    </label>
+
+    <input type="range" name="rentabilidad" min="10" max="100" step="10" value="50"
+           oninput="valorRentabilidad.innerText=this.value">
+    <span id="valorRentabilidad">50</span>
+
+    <br><br>
+
+    <button type="submit">
+        Evaluar
+    </button>
+
+</form>
+{% if perfil %}
+<div class="tarjetas">
+
+    <div class="tarjeta {{ color_perfil }}">
+        <h4>Perfil</h4>
+        <p>{{ perfil }}</p>
+    </div>
+
+    <div class="tarjeta {{ color_prioridad }}">
+        <h4>Prioridad</h4>
+        <p>{{ prioridad }}</p>
+    </div>
+
+    <div class="tarjeta estrategia">
+        <h4>Estrategia</h4>
+        <p>{{ estrategia }}</p>
+    </div> 
+
+ </div>
+
+    <h3>Análisis</h3>
+
+    <div class="explicacion-box">
+        <pre>{{ explicacion }}</pre>
+    </div>
+
+{% endif %}
+
+</div>
+
+</body>
+</html>
